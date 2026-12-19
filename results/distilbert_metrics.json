@@ -1,0 +1,151 @@
+{
+  "config": {
+    "model_name": "distilbert-base-uncased",
+    "max_len": 128,
+    "batch_size": 16,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "focal_gamma": 2.0,
+    "aug_p": 0.3,
+    "test_size": 0.2,
+    "val_size": 0.1,
+    "seed": 42
+  },
+  "smoke_test": false,
+  "binary": {
+    "threshold": 0.24,
+    "default": {
+      "accuracy": 0.8921985815602836,
+      "macro_precision": 0.8036246045040014,
+      "macro_recall": 0.7905646094932763,
+      "macro_f1": 0.7968422968422968,
+      "negative_recall": 0.6403508771929824,
+      "negative_precision": 0.6759259259259259,
+      "per_class": {
+        "Negative": {
+          "precision": 0.6759259259259259,
+          "recall": 0.6403508771929824,
+          "f1-score": 0.6576576576576577,
+          "support": 114.0
+        },
+        "Positive": {
+          "precision": 0.931323283082077,
+          "recall": 0.9407783417935702,
+          "f1-score": 0.936026936026936,
+          "support": 591.0
+        }
+      }
+    },
+    "tuned": {
+      "accuracy": 0.8638297872340426,
+      "macro_precision": 0.7577789994502474,
+      "macro_recall": 0.8479829014159765,
+      "macro_f1": 0.7883571410702224,
+      "negative_recall": 0.8245614035087719,
+      "negative_precision": 0.5529411764705883,
+      "per_class": {
+        "Negative": {
+          "precision": 0.5529411764705883,
+          "recall": 0.8245614035087719,
+          "f1-score": 0.6619718309859155,
+          "support": 114.0
+        },
+        "Positive": {
+          "precision": 0.9626168224299065,
+          "recall": 0.871404399323181,
+          "f1-score": 0.9147424511545293,
+          "support": 591.0
+        }
+      },
+      "roc_auc_negative": 0.9127853474634131
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.12857332195066873,
+        "val_macro_f1": 0.7366899766899767,
+        "val_neg_recall": 0.8070175438596491
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.058909447098868854,
+        "val_macro_f1": 0.78556191283464,
+        "val_neg_recall": 0.6842105263157895
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.025066947395062624,
+        "val_macro_f1": 0.8168453822206849,
+        "val_neg_recall": 0.7192982456140351
+      }
+    ],
+    "split_sizes": {
+      "train_before_aug": 2467,
+      "train_after_aug": 2864,
+      "val": 353,
+      "test": 705
+    }
+  },
+  "multiclass": {
+    "metrics": {
+      "accuracy": 0.6755126658624849,
+      "macro_precision": 0.6210659992786467,
+      "macro_recall": 0.6425491116484671,
+      "macro_f1": 0.6296231109630718,
+      "negative_recall": 0.5614035087719298,
+      "negative_precision": 0.5039370078740157,
+      "per_class": {
+        "Negative": {
+          "precision": 0.5039370078740157,
+          "recall": 0.5614035087719298,
+          "f1-score": 0.5311203319502075,
+          "support": 114.0
+        },
+        "Neutral": {
+          "precision": 0.7651869158878505,
+          "recall": 0.6865828092243187,
+          "f1-score": 0.7237569060773481,
+          "support": 954.0
+        },
+        "Positive": {
+          "precision": 0.5940740740740741,
+          "recall": 0.6796610169491526,
+          "f1-score": 0.6339920948616601,
+          "support": 590.0
+        }
+      }
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.3743313582825292,
+        "val_macro_f1": 0.6022636003559793,
+        "val_neg_recall": 0.7719298245614035
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2286141751545299,
+        "val_macro_f1": 0.6261716805027517,
+        "val_neg_recall": 0.42105263157894735
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.13933593482163148,
+        "val_macro_f1": 0.6319845498928317,
+        "val_neg_recall": 0.5789473684210527
+      }
+    ],
+    "split_sizes": {
+      "train_before_aug": 5801,
+      "train_after_aug": 6198,
+      "val": 829,
+      "test": 1658
+    }
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1"
+  }
+}
