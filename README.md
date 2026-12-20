@@ -12,6 +12,8 @@
 
 **🤗 Models on the Hugging Face Hub:** [binary](https://huggingface.co/localhost2002/apple-google-tweet-sentiment-binary) · [multiclass](https://huggingface.co/localhost2002/apple-google-tweet-sentiment-multiclass)
 
+> **Note:** A live demo of the Streamlit dashboard on Streamlit Community Cloud is coming soon. Until then, you can run it locally with `streamlit run sentiment_app.py`.
+
 ---
 
 ## Business Problem
